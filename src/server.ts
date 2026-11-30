@@ -1,4 +1,4 @@
-import { z } from "zod/v4";
+import { z } from "@runapi.ai/mcp-core";
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import {
   createModelServer,
