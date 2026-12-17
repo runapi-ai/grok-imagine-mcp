@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.3.0](https://github.com/runapi-ai/grok-imagine-mcp/releases/tag/v0.3.0) - 2026-12-17
+
+### Removed
+- Remove `spicy` from Grok Imagine video `motion_style` options in the embedded MCP contract.
+  Migration: Use `fun`, `normal`, or omit `motion_style`.
+- Remove the retired enable_safety_checker option from the embedded MCP contract.
+  Migration: Omit enable_safety_checker from requests; the API silently ignores it for existing callers.
+
+
 ## [v0.2.3](https://github.com/runapi-ai/grok-imagine-mcp/releases/tag/v0.2.3) - 2026-11-30
 
 ### Changed

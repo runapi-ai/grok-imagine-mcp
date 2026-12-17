@@ -43,10 +43,6 @@
           "aspect_ratio": {
             "type": "string"
           },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Enable content safety checks."
-          },
           "mask_indices": {
             "description": "Not accepted by this model."
           },
@@ -96,10 +92,6 @@
             ],
             "required": true,
             "description": "Output aspect ratio."
-          },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Not accepted by this model."
           },
           "mask_indices": {
             "description": "Not accepted by this model."
@@ -199,10 +191,9 @@
             "type": "string",
             "enum": [
               "fun",
-              "normal",
-              "spicy"
+              "normal"
             ],
-            "description": "Video motion style; spicy requires source_task_id."
+            "description": "Video motion style."
           },
           "duration_seconds": {
             "type": "integer",
@@ -229,10 +220,6 @@
               "9:16"
             ],
             "description": "Output aspect ratio."
-          },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Enable content safety checks."
           }
         },
         "grok-imagine-video-1.5-fast": {
@@ -298,10 +285,6 @@
               "2:3"
             ],
             "description": "Output aspect ratio."
-          },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Not accepted by this model."
           }
         },
         "grok-imagine-video-1.5-preview": {
@@ -372,10 +355,6 @@
             ],
             "default": "auto",
             "description": "Output aspect ratio."
-          },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Not accepted by this model."
           }
         }
       }
@@ -445,10 +424,6 @@
             "required": true,
             "description": "Output aspect ratio."
           },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Not accepted by this model."
-          },
           "enable_pro": {
             "type": "boolean",
             "description": "Not accepted by this model."
@@ -482,10 +457,6 @@
             ],
             "default": "1:1",
             "description": "Output aspect ratio."
-          },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Enable content safety checks."
           },
           "enable_pro": {
             "type": "boolean",
@@ -541,8 +512,7 @@
             "type": "string",
             "enum": [
               "fun",
-              "normal",
-              "spicy"
+              "normal"
             ],
             "description": "Video motion style."
           },
@@ -560,10 +530,6 @@
             ],
             "default": "480p",
             "description": "Output resolution."
-          },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Enable content safety checks."
           }
         },
         "grok-imagine-video-1.5-fast": {
@@ -617,10 +583,6 @@
             ],
             "default": "480p",
             "description": "Output resolution."
-          },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Not accepted by this model."
           }
         },
         "grok-imagine-video-1.5-preview": {
@@ -679,10 +641,6 @@
             ],
             "default": "480p",
             "description": "Output resolution."
-          },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Not accepted by this model."
           }
         }
       }
